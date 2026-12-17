@@ -4,7 +4,7 @@ Hi! This is a pure Python **2×2 Factorial Experiment Analyzer** built with `pan
 
 ## What It Does
 
-1. **Two-Way ANOVA in Pure Python**: Calculates the main effect of Factor A, the main effect of Factor B, and their **A × B Interaction Effect**.
+1. **Two-Way ANOVA in Python**: Calculates the main effect of Factor A, the main effect of Factor B, and their **A × B Interaction Effect**.
 2. **Classic Interaction Plot**: Shows whether the two lines cross or stay parallel so you can spot interactions at a glance.
 3. **Interactive Controls**: Pick any two 2-level factors, choose your outcome metric, adjust the significance level ($\alpha$) slider, or upload your own CSV.
 
